@@ -1,0 +1,27 @@
+.activity-preview {
+    padding: 0 28px 28px;
+}
+
+.preview-frame {
+    position: relative;
+    aspect-ratio: 1440 / 810;
+    overflow: hidden;
+    border: 1px solid var(--line-soft);
+    border-radius: var(--radius-md);
+    background: var(--surface-soft);
+    box-shadow: var(--shadow-soft);
+}
+
+.preview-frame iframe {
+    position: absolute;
+    inset: 0 auto auto 0;
+    width: 1440px;
+    height: 810px;
+    border: 0;
+    transform-origin: 0 0;
+    transform: scale(var(--s, .6));
+}
+
+#bento-layout {
+    grid-column: 1 / -1;
+}
