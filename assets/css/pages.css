@@ -615,10 +615,16 @@ body.modal-open {
   }
 }
 
+
 @media (max-width: 760px) {
   .activity-qr img {
     width: 60px !important;
     height: 60px !important;
+  }
+
+  .activity-tile:not(.activity-tile--wide) .icon-tile {
+    margin-top: 10px !important;
+    margin-bottom: 14px !important;
   }
 
   .activity-tile--wide .activity-side {
