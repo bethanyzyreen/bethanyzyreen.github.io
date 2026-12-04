@@ -615,7 +615,6 @@ body.modal-open {
   }
 }
 
-
 @media (max-width: 760px) {
   .activity-qr img {
     width: 60px !important;
@@ -630,5 +629,17 @@ body.modal-open {
   .activity-tile--wide .activity-side {
     align-items: flex-start !important;
     margin-top: 20px;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 860px) {
+
+  .bento--projects .tile.c5,
+  .bento--projects .tile.c7 {
+    grid-column: span 6;
+  }
+
+  .bento--projects .tile.c7.r2 {
+    grid-column: span 12;
   }
 }
