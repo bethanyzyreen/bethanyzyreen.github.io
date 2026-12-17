@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact – Bethany Zyreen</title>
+    <link rel="icon" type="image/svg+xml" href="assets/img/Group13.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/base.css">
+</head>
+
+<body>
+    <div class="container pb-5" style="max-width: 1152px;">
+
+        <div data-shared="header"></div>
+
+        <main class="row g-5 align-items-start py-5">
+            <!-- Contact details -->
+            <section class="col-lg-6 pt-lg-4" aria-labelledby="contact-title">
+                <p class="label mb-4">CONTACT · FILE 2026-BZ</p>
+                <h1 id="contact-title" class="mb-3"
+                    style="font-family: var(--font-display); font-size: clamp(44px, 6vw, 72px);">Open a new case</h1>
+                <p class="fs-4 mb-5">Have a project, internship or idea in mind?</p>
+
+                <dl class="m-0" style="border-top: 1px dashed var(--dash); font-family: var(--font-mono);">
+                    <div class="d-flex gap-3 py-3" style="border-bottom: 1px dashed var(--dash);">
+                        <dt class="label fw-normal" style="flex: 0 0 160px;">EMAIL</dt>
+                        <dd class="m-0"><a
+                                href="mailto:bethany.zyreenamosco4@email.com">bethany.zyreenamosco4@email.com</a></dd>
+                    </div>
+                    <div class="d-flex gap-3 py-3" style="border-bottom: 1px dashed var(--dash);">
+                        <dt class="label fw-normal" style="flex: 0 0 160px;">PHONE</dt>
+                        <dd class="m-0">+63 927 982 3812</dd>
+                    </div>
+                    <div class="d-flex gap-3 py-3" style="border-bottom: 1px dashed var(--dash);">
+                        <dt class="label fw-normal" style="flex: 0 0 160px;">BASED IN</dt>
+                        <dd class="m-0">Tanauan, Batangas</dd>
+                    </div>
+                </dl>
+            </section>
+
+            <!-- Message form -->
+            <section class="col-lg-6" aria-label="Send a message">
+                <form id="contact-form" class="card p-5" style="box-shadow: 14px 18px 0 var(--shadow);">
+                    <p class="label pb-4 mb-4" style="border-bottom: 1px dashed var(--dash);">NEW MESSAGE</p>
+
+                    <label for="contact-name" class="form-label label">NAME</label>
+                    <input type="text" id="contact-name" class="form-control mb-4" required autocomplete="name"
+                        style="border-color: var(--terracotta); border-radius: 16px;">
+
+                    <label for="contact-email" class="form-label label">YOUR EMAIL</label>
+                    <input type="email" id="contact-email" class="form-control mb-4" required autocomplete="email"
+                        style="border-color: var(--terracotta); border-radius: 16px;">
+
+                    <label for="contact-message" class="form-label label">MESSAGE</label>
+                    <textarea id="contact-message" class="form-control mb-4" rows="6" required
+                        style="border-color: var(--terracotta); border-radius: 16px;"></textarea>
+
+                    <div class="d-flex flex-wrap align-items-center gap-3">
+                        <button type="submit" class="btn btn-solid">Send message</button>
+                        <span class="label" style="color: var(--muted);">Opens in your email app</span>
+                    </div>
+                </form>
+            </section>
+        </main>
+
+        <div data-shared="footer"></div>
+
+    </div>
+
+    <script src="assets/js/shared.js"></script>
+    <script src="assets/js/contact.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

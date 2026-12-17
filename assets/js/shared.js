@@ -1,7 +1,3 @@
-// Shared header and footer, written once and injected on every page.
-// Usage on any page: <div data-shared="header"></div> ... <div data-shared="footer"></div>
-// No fetch() is used, so it also works when a page is opened straight from the file system.
-
 const sharedComponents = {
   header: `
     <header class="site-header sticky-top">
@@ -39,8 +35,8 @@ document.querySelectorAll('[data-shared]').forEach((placeholder) => {
   placeholder.outerHTML = markup;
 });
 
-// Highlight the link of the page being viewed.
 const currentPage = location.pathname.split('/').pop() || 'index.html';
 document.querySelectorAll('.site-header .nav-link').forEach((link) => {
   if (link.getAttribute('href') === currentPage) link.classList.add('active');
 });
+
