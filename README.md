@@ -55,7 +55,3 @@ python3 -m http.server 8000
 ```
 
 Then visit http://localhost:8000. The midterm project needs an internet connection (Bootstrap CDN and its character API).
-
-## Deploy
-
-Hosted with GitHub Pages. Push to the `main` branch of `bethanyzyreen.github.io`.
