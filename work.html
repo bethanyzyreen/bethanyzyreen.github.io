@@ -19,28 +19,35 @@
 <body>
   <div data-shared="header"></div>
 
-    <div class="container pb-5" style="max-width:1152px">
+  <div class="container pb-5" style="max-width:1152px">
 
-        <main>
-            <section id="activities" class="py-5" style="border-top:1px dashed var(--dash)">
-                <h1 class="mb-4" style="font-family:var(--display);font-size:44px">Activities</h1>
-                <div id="activities-list" class="row g-4"></div>
-            </section>
+    <main>
+      <header class="pt-5 pb-4">
+        <p class="mb-3" style="font-family:var(--mono);font-size:13px;color:var(--accent)">WORK · FILE 2026-BZ</p>
+        <h1 class="mb-3" style="font-family:var(--display);font-size:clamp(44px,6vw,72px);line-height:1.1">Case files
+        </h1>
+        <p class="fs-5 mb-0" style="color:var(--muted);max-width:25em">Class activities and the projects I have built,
+          with links to open each one.</p>
+      </header>
+      <section id="activities" class="py-5" style="border-top:1px dashed var(--dash)">
+        <h1 class="mb-4" style="font-family:var(--display);font-size:44px">Activities</h1>
+        <div id="activities-list" class="row g-4"></div>
+      </section>
 
-            <section id="projects" class="py-5" style="border-top:1px dashed var(--dash)">
-                <h2 class="mb-4" style="font-family:var(--display);font-size:44px">Case files</h2>
-                <div id="projects-list" class="row g-4"></div>
-            </section>
-        </main>
+      <section id="projects" class="py-5" style="border-top:1px dashed var(--dash)">
+        <h2 class="mb-4" style="font-family:var(--display);font-size:44px">Case files</h2>
+        <div id="projects-list" class="row g-4"></div>
+      </section>
+    </main>
 
-        <div data-shared="footer"></div>
+    <div data-shared="footer"></div>
 
-    </div>
+  </div>
 
-    <script src="assets/js/shared.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
-        crossorigin="anonymous"></script>
+  <script src="assets/js/shared.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
 
   <script>
     const TITLE_STYLE = 'font-family:var(--display);font-size:26px;line-height:1.2';
@@ -104,7 +111,6 @@
         stack: 'C++, OOP',
         name: 'Measurement Conversion System',
         description: 'Console converter covering 10 categories with input validation.',
-        dark: true
       }
     ];
 
@@ -126,12 +132,12 @@
 
     const projectCard = (p) => `
       <div class="col-md-6 col-lg-4">
-        <article class="card h-100 p-4 d-flex flex-column gap-3" style="${CARD_STYLE}${p.dark ? ';background:var(--ink);border-color:var(--ink);color:var(--paper)' : ''}">
-          <p class="m-0" style="${LABEL_STYLE}${p.dark ? ';color:var(--paper)' : ''}">${p.label} · ${p.stack}</p>
+        <article class="card h-100 p-4 d-flex flex-column gap-3" style="${CARD_STYLE}">
+          <p class="m-0" style="${LABEL_STYLE}">${p.label} · ${p.stack}</p>          
           ${p.image ? `<img style="width:100%;height:180px;object-fit:cover;object-position:top;border-radius:12px" src="${p.image}" alt="${p.alt}" loading="lazy">` : ''}
           <h3 class="m-0${p.image ? '' : ' mt-auto'}" style="${TITLE_STYLE}">${p.name}</h3>
-          <p class="m-0"${p.dark ? '' : ' style="color:var(--muted)"'}>${p.description}</p>
-        </article>
+          <p class="m-0" style="color:var(--muted)">${p.description}</p>        
+          </article>
       </div>`;
 
     document.getElementById('activities-list').innerHTML = activities.map(activityCard).join('');
