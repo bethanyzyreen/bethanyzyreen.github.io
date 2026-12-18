@@ -35,8 +35,8 @@ The activities and the midterm project are documented in [`WebDev-Activities/REA
 │   ├── Activity2/          json.html + assets/img
 │   └── midterm_project/    index.html, view.html + assets/ (css, js, img)
 └── assets/
-    ├── css/    style.css, pages.css (portfolio) · resume.css (resume)
-    ├── js/     script.js (portfolio) · legacy.js (resume)
+    ├── css/    base.css
+    ├── js/     shared.js
     └── img/    images and screenshots
 ```
 
@@ -53,5 +53,3 @@ Open `portfolio.html` in a browser, or serve the folder:
 ```bash
 python3 -m http.server 8000
 ```
-
-Then visit http://localhost:8000. The midterm project needs an internet connection (Bootstrap CDN and its character API).

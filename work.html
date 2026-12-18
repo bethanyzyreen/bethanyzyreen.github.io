@@ -2,32 +2,33 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Work – Bethany Zyreen</title>
-    <link rel="icon" type="image/svg+xml" href="assets/img/Group13.svg">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap"
-        rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-    <link rel="stylesheet" href="assets/css/base.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work – Bethany Zyreen</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/Group13.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link rel="stylesheet" href="assets/css/base.css">
 </head>
 
 <body>
-    <div class="container pb-5" style="max-width: 1152px;">
+  <div data-shared="header"></div>
 
-        <div data-shared="header"></div>
+    <div class="container pb-5" style="max-width:1152px">
+
         <main>
-            <section id="activities" class="section">
-                <h1 class="section-title">Activities</h1>
+            <section id="activities" class="py-5" style="border-top:1px dashed var(--dash)">
+                <h1 class="mb-4" style="font-family:var(--display);font-size:44px">Activities</h1>
                 <div id="activities-list" class="row g-4"></div>
             </section>
 
-            <section id="projects" class="section">
-                <h2 class="section-title">Case files</h2>
+            <section id="projects" class="py-5" style="border-top:1px dashed var(--dash)">
+                <h2 class="mb-4" style="font-family:var(--display);font-size:44px">Case files</h2>
                 <div id="projects-list" class="row g-4"></div>
             </section>
         </main>
@@ -37,10 +38,105 @@
     </div>
 
     <script src="assets/js/shared.js"></script>
-    <script src="assets/js/work.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
         crossorigin="anonymous"></script>
+
+  <script>
+    const TITLE_STYLE = 'font-family:var(--display);font-size:26px;line-height:1.2';
+    const ACTIVITY_BASE_URL = 'https://bethanyzyreen.github.io/WebDev-Activities/';
+    const QR_API_URL = 'https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=';
+
+    const activities = [
+      {
+        label: 'Midterm project',
+        name: 'NARUTOVERSE',
+        description: 'Character guide with search, clan filters, sorting and pagination.',
+        path: 'midterm_project/index.html'
+      },
+      {
+        label: 'Activity 1',
+        name: 'Bento Layout',
+        description: 'Class schedule, to-do list, task chart and quote card.',
+        path: 'Activity1/bento.html'
+      },
+      {
+        label: 'Activity 2',
+        name: 'Pastry Menu',
+        description: 'Aethera Delights menu with live search and filters.',
+        path: 'Activity2/json.html'
+      }
+    ];
+
+    const projects = [
+      {
+        label: 'Case 001',
+        stack: 'PHP, MySQL, Bootstrap',
+        name: 'Qydentra',
+        description: 'Appointments, live queue, patient records and audit logs for a dental clinic.',
+        image: 'assets/img/qydentra.jpg',
+        alt: 'Qydentra sign-in screen'
+      },
+      {
+        label: 'Case 002',
+        stack: 'PHP, MySQL',
+        name: 'Zythera',
+        description: 'Furniture store with cart, checkout and admin dashboard.',
+        image: 'assets/img/zythera.jpg',
+        alt: 'Zythera home page'
+      },
+      {
+        label: 'Case 003',
+        stack: 'HTML, CSS, JavaScript',
+        name: 'Sunset Pages',
+        description: 'Bookstore with photo galleries and star ratings.',
+        image: 'assets/img/sunsetpages.jpg',
+        alt: 'Sunset Pages home screen'
+      },
+      {
+        label: 'Case 004',
+        stack: 'Kodular, Android',
+        name: 'Zyreen Mobile Bookstore App',
+        description: 'Android bookstore with peso pricing and an Add to Cart flow.'
+      },
+      {
+        label: 'Case 005',
+        stack: 'C++, OOP',
+        name: 'Measurement Conversion System',
+        description: 'Console converter covering 10 categories with input validation.',
+        dark: true
+      }
+    ];
+
+    const activityCard = (a) => {
+      const url = ACTIVITY_BASE_URL + a.path;
+      return `
+      <div class="col-md-6 col-lg-4">
+        <article class="card h-100 p-4 d-flex flex-column gap-3" style="${CARD_STYLE}">
+          <p class="m-0" style="${LABEL_STYLE}">${a.label}</p>
+          <h3 class="m-0" style="${TITLE_STYLE}">${a.name}</h3>
+          <p class="m-0" style="color:var(--muted)">${a.description}</p>
+          <div class="d-flex flex-wrap align-items-end justify-content-between gap-3 mt-auto pt-2">
+            <a class="${BTN_CLASS}" style="${BTN_SOLID_STYLE}" href="${url}" target="_blank" rel="noopener">Open activity</a>
+            <img style="width:104px;height:104px;border:1px solid var(--line);border-radius:8px;background:#fff" src="${QR_API_URL + encodeURIComponent(url)}" width="104" height="104" alt="QR code for ${a.name}">
+          </div>
+        </article>
+      </div>`;
+    };
+
+    const projectCard = (p) => `
+      <div class="col-md-6 col-lg-4">
+        <article class="card h-100 p-4 d-flex flex-column gap-3" style="${CARD_STYLE}${p.dark ? ';background:var(--ink);border-color:var(--ink);color:var(--paper)' : ''}">
+          <p class="m-0" style="${LABEL_STYLE}${p.dark ? ';color:var(--paper)' : ''}">${p.label} · ${p.stack}</p>
+          ${p.image ? `<img style="width:100%;height:180px;object-fit:cover;object-position:top;border-radius:12px" src="${p.image}" alt="${p.alt}" loading="lazy">` : ''}
+          <h3 class="m-0${p.image ? '' : ' mt-auto'}" style="${TITLE_STYLE}">${p.name}</h3>
+          <p class="m-0"${p.dark ? '' : ' style="color:var(--muted)"'}>${p.description}</p>
+        </article>
+      </div>`;
+
+    document.getElementById('activities-list').innerHTML = activities.map(activityCard).join('');
+    document.getElementById('projects-list').innerHTML = projects.map(projectCard).join('');
+  </script>
 </body>
 
 </html>

@@ -17,58 +17,59 @@
 </head>
 
 <body>
-  <div class="container pb-5" style="max-width: 1152px;">
+  <div data-shared="header"></div>
 
-    <div data-shared="header"></div>
+  <div class="container pb-5" style="max-width:1152px">
+
 
     <main>
       <!-- HERO -->
       <section id="home" class="row align-items-center g-5 py-5">
         <div class="col-lg-6">
-          <p class="label mb-0">FILE 2026-BZ · STATUS: OPEN TO INTERNSHIPS</p>
+          <p class="mb-0" style="font-family:var(--mono);font-size:13px;color:var(--accent)">FILE 2026-BZ · STATUS: OPEN TO INTERNSHIPS</p>
           <h1 class="my-4"
-            style="font-family: var(--font-display); font-size: clamp(56px, 8vw, 96px); line-height: 1.02;">
+            style="font-family:var(--display);font-size:clamp(56px,8vw,96px);line-height:1.02">
             Bethany<br>Zyreen</h1>
-          <p class="mb-2" style="font-family: var(--font-mono);">Aspiring Forensic Computer Analyst</p>
-          <p class="fs-5" style="color: var(--muted); max-width: 30em;">
+          <p class="mb-2" style="font-family:var(--mono)">Aspiring Forensic Computer Analyst</p>
+          <p class="fs-5" style="color:var(--muted);max-width:30em">
             Third-year BSIT student at PUP Sto. Tomas. I build PHP and MySQL systems, and study how data is stored,
             traced and protected.
           </p>
           <div class="d-flex flex-wrap gap-3">
-            <a class="btn btn-solid" href="work.html">View my work</a>
-            <a class="btn" href="resume.html">Resume</a>
+            <a class="btn rounded-pill px-4 py-2 fw-semibold" style="background:var(--ink);border-color:var(--ink);color:var(--paper)" href="work.html">View my work</a>
+            <a class="btn rounded-pill px-4 py-2 fw-semibold" style="border-color:var(--ink);color:var(--ink)" href="resume.html">Resume</a>
           </div>
         </div>
 
         <section class="col-lg-6" aria-roledescription="carousel" aria-label="Projects and activities">
-          <article class="card project-card p-4 d-flex flex-column gap-3">
-            <div class="label d-flex justify-content-between gap-3">
+          <article class="card p-4 d-flex flex-column gap-3" style="background:#fffaf6;border-color:var(--line);border-radius:20px;transform:rotate(-1.5deg);box-shadow:14px 18px 0 var(--shadow);min-height:400px">
+            <div class="d-flex justify-content-between gap-3" style="font-family:var(--mono);font-size:13px;color:var(--accent)">
               <span id="slide-label"></span>
               <span id="slide-exhibit"></span>
             </div>
             <h2 id="slide-name" class="m-0"
-              style="font-family: var(--font-display); font-size: clamp(30px, 3.6vw, 44px); line-height: 1.15;"></h2>
-            <p id="slide-subtitle" class="m-0" style="font-family: var(--font-mono); font-size: 13px;"></p>
-            <p id="slide-description" class="m-0" style="color: var(--muted);"></p>
+              style="font-family:var(--display);font-size:clamp(30px,3.6vw,44px);line-height:1.15"></h2>
+            <p id="slide-subtitle" class="m-0" style="font-family:var(--mono);font-size:13px"></p>
+            <p id="slide-description" class="m-0" style="color:var(--muted)"></p>
             <ul id="slide-tags" class="d-flex flex-wrap gap-2 list-unstyled mt-auto mb-0 p-0"></ul>
           </article>
           <div class="d-flex align-items-center gap-3 mt-5">
-            <button type="button" id="slide-previous" class="round-button" aria-label="Previous project">←</button>
-            <button type="button" id="slide-next" class="round-button" aria-label="Next project">→</button>
-            <button type="button" id="slide-toggle" class="round-button" style="font-size: 13px;"></button>
-            <span id="slide-count" class="ms-auto" style="font-family: var(--font-mono); font-size: 13px;"></span>
+            <button type="button" id="slide-previous" class="btn rounded-pill" style="min-width:48px;height:48px;border-color:var(--ink);color:var(--ink);font-family:var(--mono)" aria-label="Previous project">←</button>
+            <button type="button" id="slide-next" class="btn rounded-pill" style="min-width:48px;height:48px;border-color:var(--ink);color:var(--ink);font-family:var(--mono)" aria-label="Next project">→</button>
+            <button type="button" id="slide-toggle" class="btn rounded-pill" style="min-width:48px;height:48px;border-color:var(--ink);color:var(--ink);font-family:var(--mono);font-size:13px"></button>
+            <span id="slide-count" class="ms-auto" style="font-family:var(--mono);font-size:13px"></span>
           </div>
         </section>
       </section>
 
       <!-- ABOUT -->
-      <section id="about" class="section">
-        <h2 class="section-title">Subject profile</h2>
+      <section id="about" class="py-5" style="border-top:1px dashed var(--dash)">
+        <h2 class="mb-4" style="font-family:var(--display);font-size:44px">Subject profile</h2>
         <div class="row g-4 align-items-start">
           <div class="col-md-5 col-lg-4">
             <img src="assets/img/profile.jpeg" alt="Portrait of Bethany Zyreen" width="760" height="1016"
               class="img-fluid w-100"
-              style="aspect-ratio: 4 / 5; object-fit: cover; object-position: top; border-radius: 20px;">
+              style="aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:20px">
           </div>
           <div class="col-md-7 col-lg-8">
             <p class="fs-5 mt-0">
@@ -81,8 +82,8 @@
       </section>
 
       <!-- SKILLS -->
-      <section id="skills" class="section">
-        <h2 class="section-title">Toolkit</h2>
+      <section id="skills" class="py-5" style="border-top:1px dashed var(--dash)">
+        <h2 class="mb-4" style="font-family:var(--display);font-size:44px">Toolkit</h2>
         <div id="skills-list" class="row g-4"></div>
       </section>
     </main>
@@ -92,10 +93,76 @@
   </div>
 
   <script src="assets/js/shared.js"></script>
-  <script src="assets/js/index.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
     crossorigin="anonymous"></script>
+
+  <script>
+    const slides = [
+      { label: 'MIDTERM PROJECT', name: 'NARUTOVERSE', subtitle: 'Character Guide Website', description: 'Character guide with search, clan filters, sorting and pagination.', tags: ['HTML, CSS', 'Bootstrap 5'] },
+      { label: 'ACTIVITY 1', name: 'Bento Layout', subtitle: 'Layout activity', description: 'Class schedule, to-do list, task chart and quote card.', tags: ['Activity', 'Bento grid'] },
+      { label: 'ACTIVITY 2', name: 'Pastry Menu', subtitle: 'Aethera Delights', description: 'Pastry menu with live search and filters.', tags: ['Activity', 'Live search'] },
+      { label: 'CASE 001', name: 'Qydentra', subtitle: 'Dental Clinic Management System', description: 'Appointments, live queue, patient records and audit logs.', tags: ['PHP', 'MySQL'] },
+      { label: 'CASE 002', name: 'Zythera', subtitle: 'Furniture e-commerce', description: 'Catalog, cart, checkout and an admin dashboard.', tags: ['PHP', 'MySQL'] },
+      { label: 'CASE 003', name: 'Sunset Pages', subtitle: 'Online bookstore', description: 'Photo galleries, star ratings and genre discovery.', tags: ['HTML, CSS', 'JavaScript'] },
+      { label: 'CASE 004', name: 'Zyreen Bookstore App', subtitle: 'Android app', description: 'Bookstore with peso pricing and an Add to Cart flow.', tags: ['Kodular', 'Android'] },
+      { label: 'CASE 005', name: 'Measurement Converter', subtitle: 'Console app', description: 'Converter covering 10 categories with input validation.', tags: ['C++', 'OOP'] }
+    ];
+
+    const aboutFacts = [
+      ['Education', 'BSIT · PUP Sto. Tomas'],
+      ['Location', 'Tanauan, Batangas'],
+      ['Focus', 'Digital forensics & database administration'],
+      ['Strengths', 'Adaptability, teamwork']
+    ];
+
+    const skillGroups = {
+      'Languages': ['HTML', 'CSS', 'JavaScript', 'PHP', 'Python', 'C++'],
+      'Frameworks & platforms': ['Bootstrap', 'MySQL', 'Kodular', 'Pygame'],
+      'Tools & soft skills': ['Figma', 'Git & GitHub', 'UI/UX design', 'Attention to detail', 'Problem solving']
+    };
+
+    let current = 0;
+    let paused = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const $ = (id) => document.getElementById(id);
+
+    function showSlide() {
+      const slide = slides[current];
+      $('slide-label').textContent = slide.label;
+      $('slide-exhibit').textContent = `EXHIBIT ${String.fromCharCode(65 + current)}`;
+      $('slide-name').textContent = slide.name;
+      $('slide-subtitle').textContent = slide.subtitle;
+      $('slide-description').textContent = slide.description;
+      $('slide-tags').innerHTML = renderChips(slide.tags);
+      $('slide-count').textContent = `${current + 1} / ${slides.length}`;
+      $('slide-toggle').textContent = paused ? 'Play' : 'Pause';
+    }
+
+    function moveSlide(step) {
+      current = (current + step + slides.length) % slides.length;
+      showSlide();
+    }
+
+    $('slide-previous').onclick = () => moveSlide(-1);
+    $('slide-next').onclick = () => moveSlide(1);
+    $('slide-toggle').onclick = () => { paused = !paused; showSlide(); };
+    setInterval(() => { if (!paused) moveSlide(1); }, 4000);
+    showSlide();
+
+    $('about-facts').innerHTML = aboutFacts.map(([term, detail]) => `
+      <div class="d-flex justify-content-between gap-3 py-3" style="border-bottom:1px solid var(--line)">
+        <dt class="fw-normal" style="font-family:var(--mono)">${term}</dt>
+        <dd class="m-0 text-end">${detail}</dd>
+      </div>`).join('');
+
+    $('skills-list').innerHTML = Object.entries(skillGroups).map(([name, items]) => `
+      <div class="col-md-6 col-lg-4">
+        <article class="card h-100 p-4" style="${CARD_STYLE}">
+          <h3 class="h5 mb-3">${name}</h3>
+          <ul class="d-flex flex-wrap gap-2 list-unstyled m-0 p-0">${renderChips(items)}</ul>
+        </article>
+      </div>`).join('');
+  </script>
 </body>
 
 </html>

@@ -17,55 +17,71 @@
 </head>
 
 <body>
-    <div class="container pb-5" style="max-width: 1152px;">
+    <div data-shared="header"></div>
 
-        <div data-shared="header"></div>
+    <div class="container pb-5" style="max-width:1152px">
+
 
         <main class="row g-5 align-items-start py-5">
             <!-- Contact details -->
             <section class="col-lg-6 pt-lg-4" aria-labelledby="contact-title">
-                <p class="label mb-4">CONTACT · FILE 2026-BZ</p>
-                <h1 id="contact-title" class="mb-3"
-                    style="font-family: var(--font-display); font-size: clamp(44px, 6vw, 72px);">Open a new case</h1>
+                <p class="mb-4" style="font-family:var(--mono);font-size:13px;color:var(--accent)">CONTACT · FILE
+                    2026-BZ</p>
+                <h1 id="contact-title" class="mb-3" style="font-family:var(--display);font-size:clamp(44px,6vw,72px)">
+                    Open a new case</h1>
                 <p class="fs-4 mb-5">Have a project, internship or idea in mind?</p>
 
-                <dl class="m-0" style="border-top: 1px dashed var(--dash); font-family: var(--font-mono);">
-                    <div class="d-flex gap-3 py-3" style="border-bottom: 1px dashed var(--dash);">
-                        <dt class="label fw-normal" style="flex: 0 0 160px;">EMAIL</dt>
-                        <dd class="m-0"><a
+                <dl class="m-0" style="border-top:1px dashed var(--dash);font-family:var(--mono)">
+                    <div class="d-flex gap-3 py-3" style="border-bottom:1px dashed var(--dash)">
+                        <dt class="fw-normal"
+                            style="flex:0 0 100px;font-family:var(--mono);font-size:13px;color:var(--accent)">EMAIL</dt>
+                        <dd class="m-0 text-break"><a
                                 href="mailto:bethany.zyreenamosco4@email.com">bethany.zyreenamosco4@email.com</a></dd>
                     </div>
-                    <div class="d-flex gap-3 py-3" style="border-bottom: 1px dashed var(--dash);">
-                        <dt class="label fw-normal" style="flex: 0 0 160px;">PHONE</dt>
-                        <dd class="m-0">+63 927 982 3812</dd>
+                    <div class="d-flex gap-3 py-3" style="border-bottom:1px dashed var(--dash)">
+                        <dt class="fw-normal"
+                            style="flex:0 0 100px;font-family:var(--mono);font-size:13px;color:var(--accent)">PHONE</dt>
+                        <dd class="m-0 text-break">+63 927 982 3812</dd>
                     </div>
-                    <div class="d-flex gap-3 py-3" style="border-bottom: 1px dashed var(--dash);">
-                        <dt class="label fw-normal" style="flex: 0 0 160px;">BASED IN</dt>
-                        <dd class="m-0">Tanauan, Batangas</dd>
+                    <div class="d-flex gap-3 py-3" style="border-bottom:1px dashed var(--dash)">
+                        <dt class="fw-normal"
+                            style="flex:0 0 100px;font-family:var(--mono);font-size:13px;color:var(--accent)">BASED IN
+                        </dt>
+                        <dd class="m-0 text-break">Tanauan, Batangas</dd>
                     </div>
                 </dl>
             </section>
 
             <!-- Message form -->
             <section class="col-lg-6" aria-label="Send a message">
-                <form id="contact-form" class="card p-5" style="box-shadow: 14px 18px 0 var(--shadow);">
-                    <p class="label pb-4 mb-4" style="border-bottom: 1px dashed var(--dash);">NEW MESSAGE</p>
+                <form id="contact-form" class="card p-5"
+                    style="background:#fffaf6;border-color:var(--line);border-radius:20px;box-shadow:14px 18px 0 var(--shadow)">
+                    <p class="pb-4 mb-4"
+                        style="border-bottom:1px dashed var(--dash);font-family:var(--mono);font-size:13px;color:var(--accent)">
+                        NEW MESSAGE</p>
 
-                    <label for="contact-name" class="form-label label">NAME</label>
+                    <label for="contact-name" class="form-label"
+                        style="font-family:var(--mono);font-size:13px;color:var(--accent)">NAME</label>
                     <input type="text" id="contact-name" class="form-control mb-4" required autocomplete="name"
-                        style="border-color: var(--terracotta); border-radius: 16px;">
+                        style="background:#fffaf6;border-color:#c97b63;border-radius:16px">
 
-                    <label for="contact-email" class="form-label label">YOUR EMAIL</label>
+                    <label for="contact-email" class="form-label"
+                        style="font-family:var(--mono);font-size:13px;color:var(--accent)">YOUR EMAIL</label>
                     <input type="email" id="contact-email" class="form-control mb-4" required autocomplete="email"
-                        style="border-color: var(--terracotta); border-radius: 16px;">
+                        style="background:#fffaf6;border-color:#c97b63;border-radius:16px">
 
-                    <label for="contact-message" class="form-label label">MESSAGE</label>
+                    <label for="contact-message" class="form-label"
+                        style="font-family:var(--mono);font-size:13px;color:var(--accent)">MESSAGE</label>
                     <textarea id="contact-message" class="form-control mb-4" rows="6" required
-                        style="border-color: var(--terracotta); border-radius: 16px;"></textarea>
+                        style="background:#fffaf6;border-color:#c97b63;border-radius:16px"></textarea>
 
                     <div class="d-flex flex-wrap align-items-center gap-3">
-                        <button type="submit" class="btn btn-solid">Send message</button>
-                        <span class="label" style="color: var(--muted);">Opens in your email app</span>
+                        <button type="submit" class="btn rounded-pill px-4 py-2 fw-semibold"
+                            style="background:var(--ink);border-color:var(--ink);color:var(--paper)">Send
+                            message</button>
+                        <span
+                            style="font-family:var(--mono);font-size:13px;color:var(--accent);color:var(--muted)">Opens
+                            in your email app</span>
                     </div>
                 </form>
             </section>
@@ -76,10 +92,24 @@
     </div>
 
     <script src="assets/js/shared.js"></script>
-    <script src="assets/js/contact.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
         crossorigin="anonymous"></script>
+
+    <script>
+        const RECIPIENT = 'bethany.zyreenamosco4@email.com';
+
+        document.getElementById('contact-form').addEventListener('submit', (event) => {
+            event.preventDefault();
+            const name = document.getElementById('contact-name').value.trim();
+            const email = document.getElementById('contact-email').value.trim();
+            const message = document.getElementById('contact-message').value.trim();
+
+            const subject = `Portfolio message from ${name}`;
+            const body = `${message}\n\n— ${name} (${email})`;
+            window.location.href = `mailto:${RECIPIENT}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        });
+    </script>
 </body>
 
 </html>
