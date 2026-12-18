@@ -1,5 +1,3 @@
-// Content for the home page. Each row, chip and slide is written once and rendered by the functions below.
-
 const slides = [
   { label: 'MIDTERM PROJECT', name: 'NARUTOVERSE', subtitle: 'Character Guide Website', description: 'Character guide with search, clan filters, sorting and pagination.', tags: ['HTML, CSS', 'Bootstrap 5'] },
   { label: 'ACTIVITY 1', name: 'Bento Layout', subtitle: 'Layout activity', description: 'Class schedule, to-do list, task chart and quote card.', tags: ['Activity', 'Bento grid'] },

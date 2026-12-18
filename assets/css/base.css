@@ -29,6 +29,10 @@ a:hover {
   color: var(--accent);
 }
 
+html {
+  scroll-padding-top: 100px;
+}
+
 /* Header and footer */
 .site-header {
   z-index: 10;
