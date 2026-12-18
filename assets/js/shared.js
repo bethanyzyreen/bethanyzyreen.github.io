@@ -18,8 +18,8 @@ const shared = {
         <div class="collapse navbar-collapse justify-content-md-end" id="main-menu">
           <ul class="navbar-nav">
             <li class="nav-item ms-md-4"><a class="nav-link px-0" href="index.html">About</a></li>
-            <li class="nav-item ms-md-4"><a class="nav-link px-0" href="work.html">Work</a></li>
             <li class="nav-item ms-md-4"><a class="nav-link px-0" href="experience.html">Experience</a></li>
+            <li class="nav-item ms-md-4"><a class="nav-link px-0" href="work.html">Work</a></li>
             <li class="nav-item ms-md-4"><a class="nav-link px-0" href="contact.html">Contact</a></li>
           </ul>
         </div>
@@ -27,16 +27,58 @@ const shared = {
     </header>`,
 
   footer: `
-    <footer class="d-flex flex-wrap align-items-center justify-content-between gap-3 pt-4 mt-5" style="border-top:1px dashed var(--dash);font-family:var(--mono);font-size:13px">
-      <span>© 2026 Bethany Zyreen</span>
-      <span>Tanauan, Batangas</span>
-      <a class="py-3 my-n3" href="mailto:bethany.zyreenamosco4@email.com">bethany.zyreenamosco4@email.com</a>
-    </footer>`
+    <footer style="margin-top: 64px; background: #fff6f0; border-top: 3px solid #c97b63; color: #3d2219;">
+  <div style="max-width: 1128px; margin: 0 auto; padding: 44px 24px 24px;">
+
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px;">
+
+      <div style="max-width: 320px;">
+        <div style="display: flex; align-items: center; gap: 16px;">
+          <img src="assets/img/Group20.svg" alt="Bethany Zyreen logo"
+               style="width: 64px; height: 64px; border-radius: 50%; border: 1px solid #f0cfc2; background: #fff;">
+          <div>
+            <div style="font-family: 'Playfair Display', serif; font-size: 26px; line-height: 1.1;">Bethany Zyreen</div>
+            <div style="font-family: var(--font-mono); font-size: 12px; letter-spacing: .14em; color: #a85a43; margin-top: 6px;">PORTFOLIO</div>
+          </div>
+        </div>
+        <p style="margin: 18px 0 0; font-size: 15px; line-height: 1.7;">IT student building PHP and MySQL systems.</p>
+      </div>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 24px 72px; font-size: 15px;">
+        <nav aria-label="Footer" style="display: flex; flex-direction: column; gap: 4px;">
+          <span style="font-family: var(--font-mono); font-size: 12px; color: #a85a43; margin-bottom: 6px;">Navigate</span>
+          <a href="index.html#about" style="padding: 6px 0; color: #3d2219; text-decoration: none;">About</a>
+          <a href="work.html" style="padding: 6px 0; color: #3d2219; text-decoration: none;">Work</a>
+          <a href="experience.html" style="padding: 6px 0; color: #3d2219; text-decoration: none;">Experience</a>
+          <a href="contact.html" style="padding: 6px 0; color: #3d2219; text-decoration: none;">Contact</a>
+        </nav>
+        <div style="display: flex; flex-direction: column; gap: 4px;">
+          <span style="font-family: var(--font-mono); font-size: 12px; color: #a85a43; margin-bottom: 6px;">Reach me</span>
+          <a href="mailto:bethany.zyreenamosco4@email.com" style="padding: 6px 0; color: #3d2219; text-decoration: underline;">bethany.zyreenamosco4@email.com</a>
+          <span style="padding: 6px 0;">Tanauan, Batangas</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div style="margin-top: 36px; padding-top: 16px; border-top: 1px dashed var(--dash); font-family: var(--font-mono); font-size: 13px;">
+      © 2026 Bethany Zyreen
+    </div>
+
+  </div>
+</footer>`
 };
 
 document.querySelectorAll('[data-shared]').forEach((el) => {
   el.outerHTML = shared[el.dataset.shared];
 });
+
+const footerEl = document.querySelector('footer[style*="margin-top: 64px"]');
+if (footerEl) {
+  const wrapper = footerEl.closest('.container');
+  if (wrapper) wrapper.style.paddingBottom = '0';
+  document.body.style.marginBottom = '0';
+}
 
 const currentPage = location.pathname.split('/').pop() || 'index.html';
 document.querySelectorAll('header .nav-link').forEach((link) => {

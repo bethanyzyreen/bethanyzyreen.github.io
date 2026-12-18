@@ -52,8 +52,6 @@
       </div>
     </main>
 
-    <div data-shared="footer"></div>
-
   </div>
 
   <script src="assets/js/shared.js"></script>
@@ -63,10 +61,43 @@
 
   <script>
     const projects = [
-      { date: '2026', title: 'Project Developer, Qydentra', description: 'Dental clinic system with role-based dashboards, appointment booking, live queue, patient records and audit logs.', tags: ['PHP', 'MySQL', 'Bootstrap'] },
-      { date: '2026', title: 'Project Developer, Zythera', description: 'Furniture e-commerce platform with catalog, cart, checkout and admin dashboard, co-developed.', tags: ['PHP', 'MySQL', 'CSS'] },
-      { date: '2025–26', title: 'Project Developer, Sunset Pages', description: 'Responsive online bookstore with image galleries, star ratings and genre discovery.', tags: ['HTML', 'CSS', 'JavaScript'] },
-      { date: '2024–26', title: 'Collaborative academic projects', description: 'Magma Madness, a 2D Pygame title, and a C++ measurement converter built with OOP.', tags: ['Pygame', 'C++', 'OOP'] }
+      {
+        date: 'Recent',
+        items: [
+          {
+            title: 'Project Developer, VacanSee', 
+            description: 'Room vacancy system that shows which rooms are free, with login for users and a public view without signing in.',
+            tags: ['PHP', 'Postgres', 'Bootstrap']
+          },
+        ]
+      },
+      {
+        date: '2026',
+        items: [
+          { title: 'Project Developer, Qydentra', 
+          description: 'Dental clinic system with role-based dashboards, appointment booking, live queue, patient records and audit logs.', 
+          tags: ['PHP', 'MySQL', 'Bootstrap'] },
+
+          { title: 'Project Developer, Zythera', 
+          description: 'Furniture e-commerce platform with catalog, cart, checkout and admin dashboard, co-developed.', 
+          tags: ['PHP', 'MySQL', 'CSS'] }
+        ]
+      },
+      {
+        date: '2025–26',
+        items: [
+          { title: 'Project Developer, Sunset Pages', 
+          description: 'Responsive online bookstore with image galleries, star ratings and genre discovery.', 
+          tags: ['HTML', 'CSS', 'JavaScript'] }
+        ]
+      },
+      {
+        date: '2024–26',
+        items: [
+          { title: 'Collaborative academic projects', 
+          description: 'Magma Madness, a 2D Pygame title, and a C++ measurement converter built with OOP.', tags: ['Pygame', 'C++', 'OOP'] }
+        ]
+      }
     ];
 
     const education = [
@@ -76,7 +107,9 @@
     ];
 
     const certificates = [
-      { date: 'MAY 2026', title: 'Introduction to IoT and Digital Transformation', place: 'Cisco Networking Academy' }
+      { date: 'MAY 2026', 
+      title: 'Introduction to IoT and Digital Transformation', 
+      place: 'Cisco Networking Academy' }
     ];
 
     const listRow = (item, index) => `
@@ -86,13 +119,16 @@
         <p class="mb-0" style="color:var(--muted);font-size:13px">${item.place}</p>
       </div>`;
 
-    document.getElementById('project-list').innerHTML = projects.map((p) => `
+    document.getElementById('project-list').innerHTML = projects.map((group) => `
       <div class="d-flex gap-3">
-        <p class="m-0 pt-3" style="flex:0 0 72px;${LABEL_STYLE};font-size:11px">${p.date}</p>
+        <p class="m-0 pt-3" style="flex:0 0 72px;${LABEL_STYLE};font-size:11px">${group.date}</p>
         <article class="card flex-fill p-3" style="${CARD_STYLE};border-color:#e8b4a0">
-          <h3 class="mb-2 fw-semibold" style="font-size:15px">${p.title}</h3>
-          <p class="mb-3" style="color:var(--muted);font-size:14px">${p.description}</p>
-          <ul class="d-flex flex-wrap gap-2 list-unstyled m-0 p-0">${renderChips(p.tags)}</ul>
+          ${group.items.map((p, i) => `
+          <div${i ? ' class="mt-3 pt-3" style="border-top:1px dashed var(--dash)"' : ''}>
+            <h3 class="mb-2 fw-semibold" style="font-size:15px">${p.title}</h3>
+            <p class="mb-3" style="color:var(--muted);font-size:14px">${p.description}</p>
+            <ul class="d-flex flex-wrap gap-2 list-unstyled m-0 p-0">${renderChips(p.tags)}</ul>
+          </div>`).join('')}
         </article>
       </div>`).join('');
 
