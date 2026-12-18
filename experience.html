@@ -79,7 +79,6 @@
       { date: 'MAY 2026', title: 'Introduction to IoT and Digital Transformation', place: 'Cisco Networking Academy' }
     ];
 
-    // One small row: mono date, bold title, muted place. Rows after the first get a dashed divider.
     const listRow = (item, index) => `
       <div class="py-3"${index ? ' style="border-top:1px dashed var(--dash)"' : ''}>
         <p class="mb-1" style="${LABEL_STYLE};font-size:11px">${item.date}</p>
