@@ -21,6 +21,36 @@
 
   <div class="container pb-5" style="max-width:1152px">
 
+    <main>
+      <header class="pt-5 pb-4">
+        <p class="mb-3" style="font-family:var(--mono);font-size:13px;color:var(--accent)">EXPERIENCE · FILE 2026-BZ</p>
+        <h1 class="mb-3" style="font-family:var(--display);font-size:clamp(44px,6vw,72px);line-height:1.1">Case history
+        </h1>
+        <p class="fs-5 mb-0" style="color:var(--muted);max-width:25em">Projects I have built, where I studied, and what
+          I have completed so far.</p>
+      </header>
+
+      <div class="row g-5 pt-4">
+        <section class="col-lg-7">
+          <h2 class="mb-4" style="font-family:var(--display);font-size:36px">Projects</h2>
+          <div id="project-list" class="d-flex flex-column gap-3"></div>
+        </section>
+
+        <div class="col-lg-5">
+          <section>
+            <h2 class="mb-4" style="font-family:var(--display);font-size:36px">Education</h2>
+            <div id="education-list" class="card px-4"
+              style="background:#fffaf6;border-color:var(--line);border-radius:20px"></div>
+          </section>
+
+          <section class="mt-5">
+            <h2 class="mb-4" style="font-family:var(--display);font-size:36px">Certificate</h2>
+            <div id="certificate-list" class="card px-4"
+              style="background:#fffaf6;border-color:var(--line);border-radius:20px"></div>
+          </section>
+        </div>
+      </div>
+    </main>
 
     <div data-shared="footer"></div>
 
@@ -28,7 +58,48 @@
 
   <script src="assets/js/shared.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+
+  <script>
+    const projects = [
+      { date: '2026', title: 'Project Developer, Qydentra', description: 'Dental clinic system with role-based dashboards, appointment booking, live queue, patient records and audit logs.', tags: ['PHP', 'MySQL', 'Bootstrap'] },
+      { date: '2026', title: 'Project Developer, Zythera', description: 'Furniture e-commerce platform with catalog, cart, checkout and admin dashboard, co-developed.', tags: ['PHP', 'MySQL', 'CSS'] },
+      { date: '2025–26', title: 'Project Developer, Sunset Pages', description: 'Responsive online bookstore with image galleries, star ratings and genre discovery.', tags: ['HTML', 'CSS', 'JavaScript'] },
+      { date: '2024–26', title: 'Collaborative academic projects', description: 'Magma Madness, a 2D Pygame title, and a C++ measurement converter built with OOP.', tags: ['Pygame', 'C++', 'OOP'] }
+    ];
+
+    const education = [
+      { date: '2024 – now', title: 'BS Information Technology', place: 'PUP Sto. Tomas Branch' },
+      { date: '2022 – 24', title: 'Senior High School, STEM', place: 'Tanauan City Integrated High School' },
+      { date: '2019 – 22', title: 'Junior High School', place: 'Tinurik National High School' }
+    ];
+
+    const certificates = [
+      { date: 'MAY 2026', title: 'Introduction to IoT and Digital Transformation', place: 'Cisco Networking Academy' }
+    ];
+
+    // One small row: mono date, bold title, muted place. Rows after the first get a dashed divider.
+    const listRow = (item, index) => `
+      <div class="py-3"${index ? ' style="border-top:1px dashed var(--dash)"' : ''}>
+        <p class="mb-1" style="${LABEL_STYLE};font-size:11px">${item.date}</p>
+        <p class="mb-0 fw-semibold" style="font-size:14px">${item.title}</p>
+        <p class="mb-0" style="color:var(--muted);font-size:13px">${item.place}</p>
+      </div>`;
+
+    document.getElementById('project-list').innerHTML = projects.map((p) => `
+      <div class="d-flex gap-3">
+        <p class="m-0 pt-3" style="flex:0 0 72px;${LABEL_STYLE};font-size:11px">${p.date}</p>
+        <article class="card flex-fill p-3" style="${CARD_STYLE};border-color:#e8b4a0">
+          <h3 class="mb-2 fw-semibold" style="font-size:15px">${p.title}</h3>
+          <p class="mb-3" style="color:var(--muted);font-size:14px">${p.description}</p>
+          <ul class="d-flex flex-wrap gap-2 list-unstyled m-0 p-0">${renderChips(p.tags)}</ul>
+        </article>
+      </div>`).join('');
+
+    document.getElementById('education-list').innerHTML = education.map(listRow).join('');
+    document.getElementById('certificate-list').innerHTML = certificates.map(listRow).join('');
+  </script>
 </body>
 
 </html>
