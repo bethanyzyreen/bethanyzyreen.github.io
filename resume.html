@@ -4,168 +4,247 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bethany Zyreen – Resume</title>
+  <title>Bethany Zyreen - Resume</title>
   <link rel="icon" type="image/svg+xml" href="assets/img/Group13.svg">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap"
+    href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Playfair+Display:wght@700&family=Poppins:ital,wght@0,400;0,600;1,400&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <link rel="stylesheet" href="assets/css/resume.css">
-
+  <link rel="stylesheet" href="assets/css/base.css">
 </head>
 
-<body>
+<body style="margin:0">
 
-  <!-- TOOLBAR -->
-  <div class="toolbar d-flex align-items-center justify-content-between d-print-none">
-    <a href="index.html">&larr; Back to Site</a>
-    <div class="toolbar-right">
-      <button onclick="window.print()">Save as PDF</button>
-    </div>
+  <div class="r-noprint"
+    style="width:210mm;max-width:100%;margin:0 auto;padding:16px 0 0;display:flex;justify-content:space-between;align-items:center;font-size:13px">
+    <a href="index.html" style="color:var(--muted);text-decoration:none">&larr; Back to Site</a>
+    <button onclick="window.print()"
+      style="font:13px var(--mono);color:#fff;background:var(--ink);border:0;border-radius:999px;padding:8px 18px;cursor:pointer">Save
+      as PDF</button>
   </div>
 
-  <!-- RESUME -->
-  <div class="resume container">
+  <div class="r-sheet"
+    style="box-sizing:border-box;width:210mm;min-height:297mm;max-width:100%;margin:14px auto 40px;padding:clamp(16px,5vw,13mm) clamp(16px,5vw,15mm);background:#fff;border:1px solid var(--line);box-shadow:8px 10px 0 var(--shadow);font:8.8pt/1.45 Poppins,sans-serif;color:var(--ink)">
 
-    <header class="r-header">
-      <h1 class="r-name">Bethany Zyreen</h1>
-      <p class="r-role">Aspiring Forensic Computer Analyst</p>
-      <p class="r-meta">
-        Tanauan, Batangas, Philippines<span class="sep">&middot;</span>+63 927 982 3812<span
-          class="sep">&middot;</span><a
-          href="mailto:bethany.zyreenamosco4@email.com">bethany.zyreenamosco4@email.com</a><span
-          class="sep">&middot;</span><a href="https://www.linkedin.com/in/bethanyzyreenamosco" target="_blank"
-          rel="noopener noreferrer">LinkedIn</a><span class="sep">&middot;</span><a
-          href="https://github.com/bethanyzyreen" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <header style="padding-bottom:9px;border-bottom:1.5px solid var(--ink)">
+      <h1 style="margin:0;font:700 25pt/1.1 var(--display)">Bethany Zyreen</h1>
+      <p
+        style="margin:3px 0 7px;font:8.5pt var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--accent)">
+        Aspiring Forensic Computer Analyst</p>
+      <p style="margin:0;font-size:8.3pt;color:var(--muted);overflow-wrap:anywhere">
+        Tanauan,&nbsp;Batangas,&nbsp;Philippines<span
+          style="margin:0 6px;color:var(--dash)">&middot;</span>+63&nbsp;927&nbsp;982&nbsp;3812<span
+          style="margin:0 6px;color:var(--dash)">&middot;</span><a href="mailto:bethany.zyreenamosco4@email.com"
+          style="color:inherit;text-decoration:none">bethany.zyreenamosco4@email.com</a><span
+          style="margin:0 6px;color:var(--dash)">&middot;</span><a
+          href="https://www.linkedin.com/in/bethanyzyreenamosco" target="_blank" rel="noopener noreferrer"
+          style="color:inherit;text-decoration:none">LinkedIn</a><span
+          style="margin:0 6px;color:var(--dash)">&middot;</span><a href="https://github.com/bethanyzyreen"
+          target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none">GitHub</a>
       </p>
     </header>
 
-    <section class="r-section">
-      <p class="r-summary">
-        Third-year BSIT student, currently pursuing a Bachelor of
-        Science in Information Technology at the Polytechnic University of the Philippines – Sto. Tomas Branch.
-        Builds web systems, responsive interfaces, and small applications, with experience in PHP, MySQL, JavaScript, and UI/UX
-        design, while continuously learning more about digital forensics and cybersecurity.
-      </p>
-    </section>
+    <p
+      style="margin:11px 0 0;padding-bottom:11px;border-bottom:.75pt solid var(--line);color:var(--muted);text-align:justify">
+      Third-year BSIT student at the Polytechnic University of the Philippines - Sto. Tomas Branch.
+      Builds web systems, responsive interfaces, and small applications, with experience in PHP, MySQL,
+      JavaScript, and UI/UX design, while continuously learning more about digital forensics and cybersecurity.
+    </p>
 
-    <section class="r-section">
-      <h2 class="r-heading">Education</h2>
+    <div class="r-body" style="display:flex;flex-wrap:wrap;gap:14px 9mm;margin-top:11px">
 
-      <div class="r-entry">
-        <div class="r-entry-top d-flex justify-content-between align-items-baseline flex-wrap gap-2">
-          <h3 class="r-entry-title">Bachelor of Science in Information Technology</h3>
-          <span class="r-entry-date">2024 – Present</span>
-        </div>
-        <p class="r-entry-org">Polytechnic University of the Philippines – Sto. Tomas Branch</p>
-      </div>
+      <main style="flex:999 1 100mm;min-width:0">
+        <section style="margin:0 0 11px">
+          <h2
+            style="margin:0 0 6px;padding-bottom:2px;border-bottom:.75pt solid var(--line);font:700 8.5pt Poppins,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)">
+            Professional Experience</h2>
+          <div style="margin:0 0 7px;break-inside:avoid">
+            <div class="r-entry-top"
+              style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 10px">
+              <h3 style="margin:0;font-size:9pt;font-weight:600;flex:1 1 60%">Project Developer - VacanSee Classroom
+                Availability &amp; Reservation System</h3>
+              <span class="r-entry-date"
+                style="flex:none;font-size:8pt;color:var(--muted);white-space:nowrap">Present</span>
+            </div>
+            <p style="margin:1px 0 2px;color:var(--muted);text-align:justify">Co-developed a web-based system for PUP
+              Sto. Tomas that replaces manual schedule checking with one platform for viewing vacant rooms and
+              submitting and tracking reservation requests.</p>
+            <p style="margin:0;font-size:8pt;color:var(--accent)"><strong style="color:var(--muted)">Stack:</strong> PHP
+              &middot; PostgreSQL &middot; Bootstrap</p>
+          </div>
+          <div style="margin:0 0 7px;break-inside:avoid">
+            <div class="r-entry-top"
+              style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 10px">
+              <h3 style="margin:0;font-size:9pt;font-weight:600;flex:1 1 60%">Project Developer - Qydentra Dental
+                Appointment &amp; Queue System</h3>
+              <span class="r-entry-date"
+                style="flex:none;font-size:8pt;color:var(--muted);white-space:nowrap">2026</span>
+            </div>
+            <p style="margin:1px 0 2px;color:var(--muted);text-align:justify">Co-developed a web-based dental clinic
+              management system with role-based dashboards for Admin, Dentist, Receptionist, and Patient. Built online
+              appointment booking, real-time queue management, patient records, staff management, audit logging, and a
+              custom-ID notification system.</p>
+            <p style="margin:0;font-size:8pt;color:var(--accent)"><strong style="color:var(--muted)">Stack:</strong> PHP
+              &middot; MySQL &middot; JavaScript &middot; Bootstrap</p>
+          </div>
+          <div style="margin:0 0 7px;break-inside:avoid">
+            <div class="r-entry-top"
+              style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 10px">
+              <h3 style="margin:0;font-size:9pt;font-weight:600;flex:1 1 60%">Project Developer - Zythera Furniture
+                Marketplace</h3>
+              <span class="r-entry-date"
+                style="flex:none;font-size:8pt;color:var(--muted);white-space:nowrap">2026</span>
+            </div>
+            <p style="margin:1px 0 2px;color:var(--muted);text-align:justify">Co-developed a premium furniture
+              e-commerce platform with a product catalog, shopping cart, checkout flow, and admin dashboard. Integrated
+              inventory tracking and order management for a polished, responsive shopping experience.</p>
+            <p style="margin:0;font-size:8pt;color:var(--accent)"><strong style="color:var(--muted)">Stack:</strong> PHP
+              &middot; MySQL &middot; CSS</p>
+          </div>
+          <div style="margin:0 0 7px;break-inside:avoid">
+            <div class="r-entry-top"
+              style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 10px">
+              <h3 style="margin:0;font-size:9pt;font-weight:600;flex:1 1 60%">Project Developer - Sunset Pages Online
+                Bookstore</h3>
+              <span class="r-entry-date" style="flex:none;font-size:8pt;color:var(--muted);white-space:nowrap">2025 -
+                2026</span>
+            </div>
+            <p style="margin:1px 0 2px;color:var(--muted);text-align:justify">Designed and developed a sunset-themed
+              online bookstore with a responsive front end, image galleries, an interactive star-rating system, and
+              genre-based book discovery, blending storytelling with e-commerce functionality.</p>
+            <p style="margin:0;font-size:8pt;color:var(--accent)"><strong style="color:var(--muted)">Stack:</strong>
+              HTML &middot; CSS &middot; JavaScript</p>
+          </div>
+          <div style="margin:0 0 7px;break-inside:avoid">
+            <div class="r-entry-top"
+              style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 10px">
+              <h3 style="margin:0;font-size:9pt;font-weight:600;flex:1 1 60%">Collaborative Academic Projects</h3>
+              <span class="r-entry-date" style="flex:none;font-size:8pt;color:var(--muted);white-space:nowrap">2024 -
+                2026</span>
+            </div>
+            <p style="margin:1px 0 2px;color:var(--muted);text-align:justify">Built <em>Magma Madness</em>, a 2D Pygame
+              title focused on gameplay mechanics and interactive design, and co-created a C++ Measurement Conversion
+              System applying OOP principles across 10 conversion categories - strengthening teamwork and technical
+              problem-solving.</p>
+            <p style="margin:0;font-size:8pt;color:var(--accent)"><strong style="color:var(--muted)">Stack:</strong>
+              Pygame &middot; C++ &middot; OOP</p>
+          </div>
+        </section>
 
-      <div class="r-entry">
-        <div class="r-entry-top d-flex justify-content-between align-items-baseline flex-wrap gap-2">
-          <h3 class="r-entry-title">Senior High School – STEM Strand</h3>
-          <span class="r-entry-date">2022 – 2024</span>
-        </div>
-        <p class="r-entry-org">Tanauan City Integrated High School</p>
-      </div>
+        <section style="margin:0">
+          <h2
+            style="margin:0 0 6px;padding-bottom:2px;border-bottom:.75pt solid var(--line);font:700 8.5pt Poppins,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)">
+            Education</h2>
+          <div style="margin:0 0 7px;break-inside:avoid">
+            <div class="r-entry-top"
+              style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 10px">
+              <h3 style="margin:0;font-size:9pt;font-weight:600;flex:1 1 60%">Bachelor of Science in Information
+                Technology</h3>
+              <span class="r-entry-date" style="flex:none;font-size:8pt;color:var(--muted);white-space:nowrap">2024 -
+                Present</span>
+            </div>
+            <p style="margin:0;color:var(--muted);font-style:italic">Polytechnic University of the Philippines - Sto.
+              Tomas Branch</p>
+          </div>
+          <div style="margin:0 0 7px;break-inside:avoid">
+            <div class="r-entry-top"
+              style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 10px">
+              <h3 style="margin:0;font-size:9pt;font-weight:600;flex:1 1 60%">Senior High School - STEM Strand</h3>
+              <span class="r-entry-date" style="flex:none;font-size:8pt;color:var(--muted);white-space:nowrap">2022 -
+                2024</span>
+            </div>
+            <p style="margin:0;color:var(--muted);font-style:italic">Tanauan City Integrated High School</p>
+          </div>
+          <div style="margin:0 0 7px;break-inside:avoid">
+            <div class="r-entry-top"
+              style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 10px">
+              <h3 style="margin:0;font-size:9pt;font-weight:600;flex:1 1 60%">Junior High School</h3>
+              <span class="r-entry-date" style="flex:none;font-size:8pt;color:var(--muted);white-space:nowrap">2019 -
+                2022</span>
+            </div>
+            <p style="margin:0;color:var(--muted);font-style:italic">Tinurik National High School</p>
+          </div>
+        </section>
+      </main>
 
-      <div class="r-entry">
-        <div class="r-entry-top d-flex justify-content-between align-items-baseline flex-wrap gap-2">
-          <h3 class="r-entry-title">Junior High School</h3>
-          <span class="r-entry-date">2019 – 2022</span>
-        </div>
-        <p class="r-entry-org">Tinurik National High School</p>
-      </div>
-    </section>
+      <aside class="r-side" style="flex:1 1 54mm;min-width:0;border-left:.75pt solid var(--line);padding-left:6mm">
+        <section style="margin:0 0 11px">
+          <h2
+            style="margin:0 0 6px;padding-bottom:2px;border-bottom:.75pt solid var(--line);font:700 8.5pt Poppins,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)">
+            Soft Skills</h2>
+          <ul class="r-list" style="margin:0;padding:0;list-style:none">
+            <li>Attention to Detail</li>
+            <li>Adaptability</li>
+            <li>Teamwork</li>
+            <li>Problem Solving</li>
+          </ul>
+        </section>
 
-    <section class="r-section">
-      <h2 class="r-heading">Experience &amp; Projects</h2>
+        <section style="margin:0 0 11px">
+          <h2
+            style="margin:0 0 6px;padding-bottom:2px;border-bottom:.75pt solid var(--line);font:700 8.5pt Poppins,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)">
+            Technical Skills</h2>
+          <p style="margin:0 0 2px;font-weight:600;font-size:8.3pt">Languages</p>
+          <ul class="r-list" style="margin:0;padding:0;list-style:none">
+            <li>HTML, CSS, PHP, JavaScript</li>
+            <li>Python, C++</li>
+          </ul>
+          <p style="margin:6px 0 2px;font-weight:600;font-size:8.3pt">Frameworks &amp; Platforms</p>
+          <ul class="r-list" style="margin:0;padding:0;list-style:none">
+            <li>Bootstrap</li>
+            <li>MySQL, PostgreSQL</li>
+            <li>Kodular, Pygame</li>
+          </ul>
+          <p style="margin:6px 0 2px;font-weight:600;font-size:8.3pt">Tools</p>
+          <ul class="r-list" style="margin:0;padding:0;list-style:none">
+            <li>Figma</li>
+            <li>Git &amp; GitHub</li>
+            <li>UI/UX Design</li>
+          </ul>
+        </section>
 
-      <div class="r-entry">
-        <div class="r-entry-top d-flex justify-content-between align-items-baseline flex-wrap gap-2">
-          <h3 class="r-entry-title">Project Developer — Qydentra Dental Appointment &amp; Queue System</h3>
-          <span class="r-entry-date">2026 – Present</span>
-        </div>
-        <p class="r-entry-desc">
-          Co-developed a web-based dental clinic management system with role-based dashboards for Admin,
-          Dentist, Receptionist, and Patient. Built online appointment booking, real-time queue management,
-          patient records, staff management, audit logging, and a custom-ID notification system.
-        </p>
-        <p class="r-stack">PHP &middot; MySQL &middot; JavaScript &middot; Bootstrap</p>
-      </div>
+        <section style="margin:0 0 11px">
+          <h2
+            style="margin:0 0 6px;padding-bottom:2px;border-bottom:.75pt solid var(--line);font:700 8.5pt Poppins,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)">
+            Languages</h2>
+          <ul class="r-list" style="margin:0;padding:0;list-style:none">
+            <li>Filipino</li>
+            <li>English</li>
+          </ul>
+        </section>
 
-      <div class="r-entry">
-        <div class="r-entry-top d-flex justify-content-between align-items-baseline flex-wrap gap-2">
-          <h3 class="r-entry-title">Project Developer — Zythera Furniture Marketplace</h3>
-          <span class="r-entry-date">2026 – Present</span>
-        </div>
-        <p class="r-entry-desc">
-          Co-developed a premium furniture e-commerce platform with a product catalog, shopping cart, checkout
-          flow, and admin dashboard. Integrated inventory tracking and order management for a polished,
-          responsive shopping experience.
-        </p>
-        <p class="r-stack">PHP &middot; MySQL &middot; CSS</p>
-      </div>
+        <section style="margin:0 0 11px">
+          <h2
+            style="margin:0 0 6px;padding-bottom:2px;border-bottom:.75pt solid var(--line);font:700 8.5pt Poppins,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)">
+            Interests</h2>
+          <ul class="r-list" style="margin:0;padding:0;list-style:none">
+            <li>Digital Forensics</li>
+            <li>Cybersecurity</li>
+            <li>UI/UX Design</li>
+          </ul>
+        </section>
 
-      <div class="r-entry">
-        <div class="r-entry-top d-flex justify-content-between align-items-baseline flex-wrap gap-2">
-          <h3 class="r-entry-title">Project Developer — Sunset Pages Online Bookstore</h3>
-          <span class="r-entry-date">2025 – 2026</span>
-        </div>
-        <p class="r-entry-desc">
-          Designed and developed a sunset-themed online bookstore with a responsive front end, image galleries,
-          an interactive star-rating system, and genre-based book discovery, blending storytelling with
-          e-commerce functionality.
-        </p>
-        <p class="r-stack">HTML &middot; CSS &middot; JavaScript</p>
-      </div>
+        <section style="margin:0">
+          <h2
+            style="margin:0 0 6px;padding-bottom:2px;border-bottom:.75pt solid var(--line);font:700 8.5pt Poppins,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)">
+            Certification</h2>
+          <p style="margin:0;font-weight:600">Introduction to IoT and Digital Transformation</p>
+          <p style="margin:0;color:var(--muted)">Cisco Networking Academy<br>Verified Certificate &middot; May 29, 2026
+          </p>
+          <p style="margin:1px 0 0;font-size:7.5pt;color:var(--muted);word-break:break-all">Cert ID:
+            1fbc596e-04af-4a70-a9e6-ae8f6c6db6cb</p>
+        </section>
+      </aside>
 
-      <div class="r-entry">
-        <div class="r-entry-top d-flex justify-content-between align-items-baseline flex-wrap gap-2">
-          <h3 class="r-entry-title">Collaborative Academic Projects</h3>
-          <span class="r-entry-date">2024 – 2026</span>
-        </div>
-        <p class="r-entry-desc">
-          Built <em>Magma Madness</em>, a 2D Pygame title focused on gameplay mechanics and interactive design,
-          and co-created a C++ Measurement Conversion System applying OOP principles across 10 conversion
-          categories — strengthening teamwork and technical problem-solving.
-        </p>
-        <p class="r-stack">Pygame &middot; C++ &middot; OOP</p>
-      </div>
-    </section>
-
-    <section class="r-section">
-      <h2 class="r-heading">Skills</h2>
-
-      <div class="row r-skill-row g-2 mb-2">
-        <div class="col-12 col-md-3 r-skill-label">Languages</div>
-        <div class="col-12 col-md-9 r-skill-list">HTML, CSS, PHP, JavaScript, Python, C++</div>
-      </div>
-      <div class="row r-skill-row g-2 mb-2">
-        <div class="col-12 col-md-3 r-skill-label">Frameworks &amp; Platforms</div>
-        <div class="col-12 col-md-9 r-skill-list">Bootstrap, MySQL, Kodular, Pygame</div>
-      </div>
-      <div class="row r-skill-row g-2 mb-2">
-        <div class="col-12 col-md-3 r-skill-label">Tools</div>
-        <div class="col-12 col-md-9 r-skill-list">Figma, Git &amp; GitHub, UI/UX Design</div>
-      </div>
-      <div class="row r-skill-row g-2 mb-2">
-        <div class="col-12 col-md-3 r-skill-label">Soft Skills</div>
-        <div class="col-12 col-md-9 r-skill-list">Attention to Detail, Adaptability, Teamwork, Problem Solving</div>
-      </div>
-    </section>
-
-    <section class="r-section">
-      <h2 class="r-heading">Certifications</h2>
-      <p class="r-cert-title">Introduction to IoT and Digital Transformation</p>
-      <p class="r-cert-meta">Cisco Networking Academy — Verified Certificate &middot; May 29, 2026</p>
-      <p class="r-cert-id">Cert ID: 1fbc596e-04af-4a70-a9e6-ae8f6c6db6cb</p>
-    </section>
-
+    </div>
   </div>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/js/legacy.js"></script>
+  <script>
+    window.addEventListener('beforeprint', function () { document.body.classList.add('printing'); });
+    window.addEventListener('afterprint', function () { document.body.classList.remove('printing'); });
+  </script>
+
 </body>
 
 </html>

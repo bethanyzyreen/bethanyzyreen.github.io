@@ -34,3 +34,43 @@ a:hover,
 .btn:hover {
   opacity: .85;
 }
+
+.r-list li {
+  position: relative;
+  padding-left: 10px;
+  margin-bottom: 1px;
+  color: var(--muted);
+}
+
+.r-list li::before {
+  content: "-";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
+
+@page {
+  size: A4;
+  margin: 0;
+}
+
+body.printing {
+  background: #fff !important;
+}
+
+.printing .r-noprint {
+  display: none !important;
+}
+
+.printing .r-sheet {
+  width: auto !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 11mm 15mm !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+.printing .r-body {
+  flex-wrap: nowrap !important;
+}
