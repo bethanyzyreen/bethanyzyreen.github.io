@@ -73,20 +73,45 @@
       <!-- ABOUT -->
       <section id="about" class="py-5" style="border-top:1px dashed var(--dash)">
         <h2 class="mb-4" style="font-family:var(--display);font-size:44px">Subject profile</h2>
-        <div class="card p-4"
-          style="background:#fffaf6;border-color:var(--line);border-radius:20px;box-shadow:14px 18px 0 var(--shadow)">
-          <div class="row g-4 align-items-start">
-            <div class="col-md-4 col-lg-3 text-center">
-              <img src="assets/img/profile.jpeg" alt="Portrait of Bethany Zyreen" width="760" height="1016"
-                class="w-100"
-                style="max-width:220px;height:auto;aspect-ratio:1;object-fit:cover;object-position:top;border-radius:16px">
-              <p class="mt-2 mb-0" style="font-family:var(--mono);font-size:13px;color:var(--accent)">SUBJECT · BZ</p>
+        <div class="d-inline-block px-4 px-md-5 py-3"
+          style="background:var(--shadow);border-radius:16px 16px 0 0;font-family:var(--mono);font-size:13px;color:var(--accent)">
+          FILE 2024-BZ · PROFILE </div>
+        <div class="card p-4 p-lg-5"
+          style="background:#fffaf6;border:1px solid var(--line);border-top:7px solid var(--shadow);border-radius:0 20px 20px 20px">
+          <div class="row g-4 g-lg-5 align-items-center">
+            <div class="col-md-5 col-lg-4 order-first order-md-last text-center">
+              <div class="d-inline-block p-3 bg-white"
+                style="width:100%;max-width:290px;border:1px solid var(--line);transform:rotate(3deg)">
+                <img src="assets/img/profile.jpeg" alt="Portrait of Bethany Zyreen" width="760" height="1016"
+                  class="d-block w-100" style="height:auto;aspect-ratio:6/7;object-fit:cover;object-position:top">
+              </div>
             </div>
-            <div class="col-md-8 col-lg-9">
-              <p class="pb-2 mb-0"
-                style="font-family:var(--mono);font-size:13px;color:var(--accent);border-bottom:1px dashed var(--dash)">
-                FILE 2024-BZ · PROFILE</p>
-              <dl id="about-facts" class="m-0"></dl>
+            <div class="col-md-7 col-lg-8">
+              <h3 class="mb-0 pb-4"
+                style="font-family:var(--display);font-size:36px;border-bottom:1px dashed var(--accent)">
+                Bethany Zyreen</h3>
+              <dl class="row row-cols-1 row-cols-sm-2 g-4 mt-1 mb-0">
+                <div class="col">
+                  <dt class="fw-normal mb-1" style="font-family:var(--mono);font-size:13px;color:var(--accent)">
+                    Education</dt>
+                  <dd class="mb-0" style="font-size:17px">BSIT · PUP Sto. Tomas</dd>
+                </div>
+                <div class="col">
+                  <dt class="fw-normal mb-1" style="font-family:var(--mono);font-size:13px;color:var(--accent)">Location
+                  </dt>
+                  <dd class="mb-0" style="font-size:17px">Tanauan, Batangas</dd>
+                </div>
+                <div class="col">
+                  <dt class="fw-normal mb-1" style="font-family:var(--mono);font-size:13px;color:var(--accent)">Focus
+                  </dt>
+                  <dd class="mb-0" style="font-size:17px">Digital forensics &amp; database administration</dd>
+                </div>
+                <div class="col">
+                  <dt class="fw-normal mb-1" style="font-family:var(--mono);font-size:13px;color:var(--accent)">
+                    Strengths</dt>
+                  <dd class="mb-0" style="font-size:17px">Adaptability, teamwork</dd>
+                </div>
+              </dl>
             </div>
           </div>
         </div>
@@ -122,13 +147,6 @@
       { label: 'CASE 007', name: 'Measurement Converter', subtitle: 'Console app', description: 'Converter covering 10 categories with input validation.', tags: ['C++', 'OOP'] }
     ];
 
-    const aboutFacts = [
-      ['Education', 'BSIT · PUP Sto. Tomas'],
-      ['Location', 'Tanauan, Batangas'],
-      ['Focus', 'Digital forensics & database administration'],
-      ['Strengths', 'Adaptability, teamwork']
-    ];
-
     const skillGroups = {
       'Languages': ['HTML', 'CSS', 'JavaScript', 'PHP', 'Python', 'C++'],
       'Frameworks & platforms': ['Bootstrap', 'MySQL', 'Kodular', 'Pygame'],
@@ -161,12 +179,6 @@
     $('slide-toggle').onclick = () => { paused = !paused; showSlide(); };
     setInterval(() => { if (!paused) moveSlide(1); }, 4000);
     showSlide();
-
-    $('about-facts').innerHTML = aboutFacts.map(([term, detail]) => `
-     <div class="d-flex gap-3 py-3" style="border-bottom:1px solid var(--line)">
-      <dt class="fw-normal" style="flex:0 0 134px;font-family:var(--mono);font-size:13px;color:var(--accent)">${term}</dt>
-      <dd class="m-0">${detail}</dd>
-      </div>`).join('');
 
     $('skills-list').innerHTML = Object.entries(skillGroups).map(([name, items]) => `
       <div class="col-md-6 col-lg-4">
