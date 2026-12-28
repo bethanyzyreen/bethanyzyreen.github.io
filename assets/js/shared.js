@@ -49,7 +49,7 @@ const shared = {
     </header>`,
 
   footer: `
-    <footer style="margin-top: 35px; padding: 24px 0 12px; border-top: 1px dashed var(--dash); text-align: center; font-size: 14px;">
+    <footer style="margin-top: 30px; padding: 20px 0 12px; border-top: 1px dashed var(--dash); text-align: center; font-size: 14px;">
       © 2024 Bethany Zyreen
     </footer>`
 };

@@ -19,7 +19,7 @@
 <body>
   <div data-shared="header"></div>
 
-  <div class="container pb-5" style="max-width:1152px">
+  <div class="container pb-2" style="max-width:1152px">
 
     <main>
       <!-- HERO -->
@@ -48,7 +48,7 @@
             <div class="d-flex justify-content-between gap-3"
               style="font-family:var(--mono);font-size:13px;color:var(--accent)">
               <span id="slide-label"></span>
-              <span id="slide-exhibit"></span>
+              <span id="slide-entry"></span>
             </div>
             <h2 id="slide-name" class="m-0"
               style="font-family:var(--display);font-size:clamp(30px,3.6vw,44px);line-height:1.15"></h2>
@@ -142,7 +142,7 @@
     function showSlide() {
       const slide = slides[current];
       $('slide-label').textContent = slide.label;
-      $('slide-exhibit').textContent = `EXHIBIT ${String.fromCharCode(65 + current)}`;
+      $('slide-entry').textContent = `ENTRY ${String.fromCharCode(65 + current)}`;
       $('slide-name').textContent = slide.name;
       $('slide-subtitle').textContent = slide.subtitle;
       $('slide-description').textContent = slide.description;
