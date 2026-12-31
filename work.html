@@ -44,6 +44,7 @@
 
   </div>
 
+  <script src="assets/js/data.js"></script>
   <script src="assets/js/shared.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
@@ -58,19 +59,19 @@
       {
         label: 'Midterm project',
         name: 'NARUTOVERSE',
-        description: 'Character guide with search, clan filters, sorting and pagination.',
+        description: DESCRIPTIONS.naruto,
         path: 'midterm_project/index.html'
       },
       {
         label: 'Activity 1',
         name: 'Bento Layout',
-        description: 'Class schedule, to-do list, task chart and quote card.',
+        description: DESCRIPTIONS.bento,
         path: 'Activity1/bento.html'
       },
       {
         label: 'Activity 2',
         name: 'Pastry Menu',
-        description: 'Aethera Delights menu with live search and filters.',
+        description: DESCRIPTIONS.pastry,
         path: 'Activity2/json.html'
       }
     ];
@@ -78,9 +79,9 @@
     const projects = [
       {
         label: 'Case 001',
-        stack: 'PHP, Postgres, Bootstrap',
+        stack: 'PHP, PostgreSQL, Bootstrap',
         name: 'VacanSee',
-        description: 'Room vacancy system that shows which rooms are free, with login for users and a public view without signing in.',
+        description: DESCRIPTIONS.vacansee,
         image: 'assets/img/vacansee.jpg',
         alt: 'VacanSee sign-in screen'
       },
@@ -88,15 +89,15 @@
         label: 'Case 002',
         stack: 'PHP, MySQL, Bootstrap',
         name: 'Qydentra',
-        description: 'Appointments, live queue, patient records and audit logs for a dental clinic.',
+        description: DESCRIPTIONS.qydentra,
         image: 'assets/img/qydentra.jpg',
         alt: 'Qydentra sign-in screen'
       },
       {
         label: 'Case 003',
-        stack: 'HTML, MySQL, Bootstrap',
+        stack: 'PHP, MySQL, Bootstrap',
         name: 'Aethera Pastries',
-        description: 'Point of sale, inventory tracking and sales history for a small pastry store.',
+        description: DESCRIPTIONS.aethera,
         image: 'assets/img/aethera.jpg',
         alt: 'Aethera Pastries point of sale screen'
       },
@@ -104,7 +105,7 @@
         label: 'Case 004',
         stack: 'PHP, MySQL',
         name: 'Zythera',
-        description: 'Furniture store with cart, checkout and admin dashboard.',
+        description: DESCRIPTIONS.zythera,
         image: 'assets/img/zythera.jpg',
         alt: 'Zythera home page'
       },
@@ -112,7 +113,7 @@
         label: 'Case 005',
         stack: 'HTML, CSS, JavaScript',
         name: 'Sunset Pages',
-        description: 'Bookstore with photo galleries and star ratings.',
+        description: DESCRIPTIONS.sunset,
         image: 'assets/img/sunsetpages.jpg',
         alt: 'Sunset Pages home screen'
       },
@@ -120,12 +121,13 @@
         label: 'Case 006',
         stack: 'Kodular, Android',
         name: 'Zyreen Mobile Bookstore App',
+        description: DESCRIPTIONS.zyreen,
       },
       {
         label: 'Case 007',
         stack: 'C++, OOP',
         name: 'Measurement Conversion System',
-        description: 'Console converter covering 10 categories with input validation.',
+        description: DESCRIPTIONS.converter,
       }
     ];
 

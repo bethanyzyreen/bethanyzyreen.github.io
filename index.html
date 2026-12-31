@@ -128,6 +128,7 @@
 
   </div>
 
+  <script src="assets/js/data.js"></script>
   <script src="assets/js/shared.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
@@ -135,16 +136,16 @@
 
   <script>
     const slides = [
-      { label: 'MIDTERM PROJECT', name: 'NARUTOVERSE', subtitle: 'Character Guide Website', description: 'Character guide with search, clan filters, sorting and pagination.', tags: ['HTML, CSS', 'Bootstrap 5'] },
-      { label: 'ACTIVITY 1', name: 'Bento Layout', subtitle: 'Layout activity', description: 'Class schedule, to-do list, task chart and quote card.', tags: ['Activity', 'Bento grid'] },
-      { label: 'ACTIVITY 2', name: 'Pastry Menu', subtitle: 'Aethera Delights', description: 'Pastry menu with live search and filters.', tags: ['Activity', 'Live search'] },
-      { label: 'CASE 001', name: 'VacanSee', subtitle: 'Room Vacancy System', description: 'Shows which rooms are vacant, with user login and a public view without signing in.', tags: ['PHP', 'MySQL'] },
-      { label: 'CASE 002', name: 'Qydentra', subtitle: 'Dental Clinic Management System', description: 'Appointments, live queue, patient records and audit logs.', tags: ['PHP', 'MySQL'] },
-      { label: 'CASE 003', name: 'Aethera Pastries', subtitle: 'Point of Sale and Inventory System', description: 'Point of sale, inventory tracking and sales history for a small pastry store.', tags: ['PHP', 'MySQL'] },
-      { label: 'CASE 004', name: 'Zythera', subtitle: 'Furniture e-commerce', description: 'Catalog, cart, checkout and an admin dashboard.', tags: ['PHP', 'MySQL'] },
-      { label: 'CASE 005', name: 'Sunset Pages', subtitle: 'Online bookstore', description: 'Photo galleries, star ratings and genre discovery.', tags: ['HTML, CSS', 'JavaScript'] },
-      { label: 'CASE 006', name: 'Zyreen Bookstore App', subtitle: 'Android app', description: 'Bookstore with peso pricing and an Add to Cart flow.', tags: ['Kodular', 'Android'] },
-      { label: 'CASE 007', name: 'Measurement Converter', subtitle: 'Console app', description: 'Converter covering 10 categories with input validation.', tags: ['C++', 'OOP'] }
+      { label: 'MIDTERM PROJECT', name: 'NARUTOVERSE', subtitle: 'Character Guide Website', description: DESCRIPTIONS.naruto, tags: ['HTML, CSS', 'Bootstrap 5'] },
+      { label: 'ACTIVITY 1', name: 'Bento Layout', subtitle: 'Layout activity', description: DESCRIPTIONS.bento, tags: ['Activity', 'Bento grid'] },
+      { label: 'ACTIVITY 2', name: 'Pastry Menu', subtitle: 'Aethera Delights', description: DESCRIPTIONS.pastry, tags: ['Activity', 'Live search'] },
+      { label: 'CASE 001', name: 'VacanSee', subtitle: 'Room Vacancy System', description: DESCRIPTIONS.vacansee, tags: ['PHP', 'PostgreSQL'] },
+      { label: 'CASE 002', name: 'Qydentra', subtitle: 'Dental Clinic Management System', description: DESCRIPTIONS.qydentra, tags: ['PHP', 'MySQL'] },
+      { label: 'CASE 003', name: 'Aethera Pastries', subtitle: 'Point of Sale and Inventory System', description: DESCRIPTIONS.aethera, tags: ['PHP', 'MySQL'] },
+      { label: 'CASE 004', name: 'Zythera', subtitle: 'Furniture e-commerce', description: DESCRIPTIONS.zythera, tags: ['PHP', 'MySQL'] },
+      { label: 'CASE 005', name: 'Sunset Pages', subtitle: 'Online bookstore', description: DESCRIPTIONS.sunset, tags: ['HTML, CSS', 'JavaScript'] },
+      { label: 'CASE 006', name: 'Zyreen Bookstore App', subtitle: 'Android app', description: DESCRIPTIONS.zyreen, tags: ['Kodular', 'Android'] },
+      { label: 'CASE 007', name: 'Measurement Converter', subtitle: 'Console app', description: DESCRIPTIONS.converter, tags: ['C++', 'OOP'] }
     ];
 
     const skillGroups = {
