@@ -67,22 +67,22 @@ document.addEventListener('DOMContentLoaded', () => {
             ['#about dl > div', 'up', 550],
             ['#about .text-center > div', 'up', 500],
         ].flatMap(([selector, fx, start]) => $$(selector).map((el, i) => ({ el, fx, delay: start + i * 120 })));
-        const reset = () => parts.forEach((p) => hide(p.el));
-        reset();
-        onScroll(about.querySelector('h2'), () => parts.forEach((p) => play(p.el, p.fx, p.delay)), reset);
+        parts.forEach((p) => hide(p.el));
+        onScroll(about.querySelector('h2'), () => parts.forEach((p) => play(p.el, p.fx, p.delay)));
     }
 
     const checkScroll = () => {
         const atBottom = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
         let delay = 0;
-        watched.forEach((item) => {
+        watched = watched.filter((item) => {
             const visible = atBottom || item.trigger.getBoundingClientRect().top < innerHeight * 0.85;
-            if (visible === !!item.shown) return;
-            item.shown = visible;
-            if (visible) item.show(delay += 100);
-            else if (item.reset) item.reset();
+            if (visible !== !!item.shown) {
+                item.shown = visible;
+                if (visible) item.show(delay += 100);
+                else item.reset?.();
+            }
+            return item.reset || !item.shown;
         });
-        watched = watched.filter((item) => item.reset || !item.shown);
     };
     addEventListener('scroll', checkScroll, { passive: true });
     addEventListener('resize', checkScroll);
