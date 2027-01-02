@@ -22,8 +22,8 @@
   <div class="container pb-2" style="max-width:1152px">
 
     <main>
-      <header class="pt-5 pb-4">
-        <p class="mb-3" style="font-family:var(--mono);font-size:13px;color:var(--accent)">WORK · FILE 2024-BZ</p>
+      <header class="pt-5 pb-4 mt-lg-4">
+        <p class="mb-4" style="font-family:var(--mono);font-size:13px;color:var(--accent)">WORK · FILE 2024-ZAI</p>
         <h1 class="mb-3" style="font-family:var(--display);font-size:clamp(44px,6vw,72px);line-height:1.1">Case files
         </h1>
         <p class="fs-5 mb-0" style="color:var(--muted);max-width:25em">Class activities and the projects I have built,
@@ -35,7 +35,7 @@
       </section>
 
       <section id="projects" class="py-5" style="border-top:1px dashed var(--dash)">
-        <h2 class="mb-4" style="font-family:var(--display);font-size:44px">Case files</h2>
+        <h2 class="mb-4" style="font-family:var(--display);font-size:44px">Projects</h2>
         <div id="projects-list" class="row g-4"></div>
       </section>
     </main>
@@ -137,7 +137,7 @@
       return `
       <div class="col-md-6 col-lg-4">
         <article class="card h-100 p-4 d-flex flex-column gap-3" style="${CARD_STYLE}">
-          <p class="m-0" style="${LABEL_STYLE}">${a.label}</p>
+          <p class="m-0" style="${LABEL_STYLE}">${a.label.toUpperCase()}</p>
           <h3 class="m-0" style="${TITLE_STYLE}">${a.name}</h3>
           <p class="m-0" style="color:var(--muted)">${a.description}</p>
           <div class="d-flex flex-wrap align-items-end justify-content-between gap-3 mt-auto pt-2">
@@ -151,7 +151,7 @@
     const projectCard = (p) => `
       <div class="col-md-6 col-lg-4">
         <article class="card h-100 p-4 d-flex flex-column gap-3" style="${CARD_STYLE}">
-          <p class="m-0" style="${LABEL_STYLE}">${p.label} · ${p.stack}</p>          
+          <p class="m-0" style="${LABEL_STYLE}">${p.label.toUpperCase()} · ${p.stack}</p>          
           ${p.image ? `<img style="width:100%;height:180px;object-fit:cover;object-position:top;border-radius:12px" src="${p.image}" alt="${p.alt}" loading="lazy">` : ''}
           <h3 class="m-0${p.image ? '' : ' mt-auto'}" style="${TITLE_STYLE}">${p.name}</h3>
           <p class="m-0" style="color:var(--muted)">${p.description}</p>        

@@ -23,9 +23,9 @@
 
     <main>
       <!-- HERO -->
-      <section id="home" class="row align-items-center g-5 py-5">
-        <div class="col-lg-6">
-          <p class="mb-0" style="font-family:var(--mono);font-size:13px;color:var(--accent)">FILE 2024-BZ · STATUS: OPEN
+      <section id="home" class="row align-items-start g-5 py-5">
+        <div class="col-lg-6 pt-lg-4">
+          <p class="mb-0" style="font-family:var(--mono);font-size:13px;color:var(--accent)">FILE 2024-ZAI · STATUS: OPEN
             TO INTERNSHIPS</p>
           <h1 class="my-4" style="font-family:var(--display);font-size:clamp(56px,8vw,96px);line-height:1.02">
             Bethany<br>Zyreen</h1>
@@ -48,7 +48,6 @@
             <div class="d-flex justify-content-between gap-3"
               style="font-family:var(--mono);font-size:13px;color:var(--accent)">
               <span id="slide-label"></span>
-              <span id="slide-entry"></span>
             </div>
             <h2 id="slide-name" class="m-0"
               style="font-family:var(--display);font-size:clamp(30px,3.6vw,44px);line-height:1.15"></h2>
@@ -75,7 +74,7 @@
         <h2 class="mb-4" style="font-family:var(--display);font-size:44px">Subject profile</h2>
         <div class="d-inline-block px-4 px-md-5 py-3"
           style="background:var(--shadow);border-radius:16px 16px 0 0;font-family:var(--mono);font-size:13px;color:var(--accent)">
-          FILE 2024-BZ · PROFILE </div>
+          FILE 2024-ZAI · PROFILE </div>
         <div class="card p-4 p-lg-5"
           style="background:#fffaf6;border:1px solid var(--line);border-top:7px solid var(--shadow);border-radius:0 20px 20px 20px">
           <div class="row g-4 g-lg-5 align-items-center">
@@ -145,8 +144,8 @@
       { label: 'CASE 003', name: 'Aethera Delights', subtitle: 'Point of Sale and Inventory System', description: DESCRIPTIONS.aethera, tags: ['PHP', 'MySQL'] },
       { label: 'CASE 004', name: 'Zythera', subtitle: 'Furniture e-commerce', description: DESCRIPTIONS.zythera, tags: ['PHP', 'MySQL'] },
       { label: 'CASE 005', name: 'Sunset Pages', subtitle: 'Online bookstore', description: DESCRIPTIONS.sunset, tags: ['HTML, CSS', 'JavaScript'] },
-      { label: 'CASE 006', name: 'Zyreen Bookstore App', subtitle: 'Android app', description: DESCRIPTIONS.zyreen, tags: ['Kodular', 'Android'] },
-      { label: 'CASE 007', name: 'Measurement Converter', subtitle: 'Console app', description: DESCRIPTIONS.converter, tags: ['C++', 'OOP'] }
+      { label: 'CASE 006', name: 'Zyreen Mobile Bookstore App', subtitle: 'Android app', description: DESCRIPTIONS.zyreen, tags: ['Kodular', 'Android'] },
+      { label: 'CASE 007', name: 'Measurement Converter System', subtitle: 'Console app', description: DESCRIPTIONS.converter, tags: ['C++', 'OOP'] }
     ];
 
     const skillGroups = {
@@ -162,7 +161,6 @@
     function showSlide() {
       const slide = slides[current];
       $('slide-label').textContent = slide.label;
-      $('slide-entry').textContent = `ENTRY ${String.fromCharCode(65 + current)}`;
       $('slide-name').textContent = slide.name;
       $('slide-subtitle').textContent = slide.subtitle;
       $('slide-description').textContent = slide.description;

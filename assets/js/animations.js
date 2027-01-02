@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const play = (el, fx, delay = 0) => {
         el.style.opacity = '';
         el.animate([FX[fx], { opacity: 1, translate: '0', scale: '1', rotate: '0deg' }],
-            { duration: 600, delay, easing: 'cubic-bezier(.2,.9,.3,1)', fill: 'backwards' });
+            { duration: 450, delay, easing: 'cubic-bezier(.2,.9,.3,1)', fill: 'backwards' });
     };
     const hide = (el) => {
         el.getAnimations().forEach((a) => a.cancel());
@@ -22,10 +22,13 @@ document.addEventListener('DOMContentLoaded', () => {
         $$(selector).forEach((el, i) => play(el, fx, start + i * gap));
 
     intro('#home > div:first-child > *', 'up');
-    intro('#home > div:first-child > p:first-child', 'stamp', 700);
     intro('#home > section, section[aria-label="Send a message"]', 'side', 300);
     intro('main > header > *, section[aria-labelledby="contact-title"] > p, #contact-title', 'up');
-    intro('section[aria-labelledby="contact-title"] .row > div', 'pop', 300, 100);
+    $$('#home > div:first-child > p:first-child, main > header > p:first-child, section[aria-labelledby="contact-title"] > p:first-child')
+        .forEach((label) => {
+            label.style.width = 'fit-content';
+            play(label, 'stamp', 400);
+        });
 
     const slideName = document.getElementById('slide-name');
     if (slideName) {
